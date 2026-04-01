@@ -1,0 +1,5 @@
+{
+  "name": "CalCourt Simulator",
+  "description": "A fully immersive, realistic California courtroom training environment with voice interactivity.",
+  "requestFramePermissions": ["microphone"]
+}
